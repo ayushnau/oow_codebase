@@ -1,0 +1,13 @@
+{
+  "name": "@oow/translator",
+  "version": "1.0.0",
+  "main": "./index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "seed:mappings": "node src/scripts/seed-mappings.js"
+  },
+  "dependencies": {
+    "@oow/models": "*"
+  }
+}
+
